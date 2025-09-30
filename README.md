@@ -31,6 +31,8 @@
 
 🤖 [**Salary Prediction System**](https://github.com/nehal-ansari/Salary-Prediction-System) – ML Regression project  
 
+🛍️ [**Online Wholesale Footwear Shop**](https://github.com/nehal-ansari/footwearShop-Project) - Full-stack web application using PHP, JS, MySQL
+
 ⚡ [**Calculator with Cython**](https://github.com/nehal-ansari/calculator-cython) – Boosting Python performance  
 
 🧮 [**Equation Solver (Python OOP)**](https://github.com/nehal-ansari/Equation-Solver-Python-OOP) – Modular problem solver    
@@ -45,6 +47,8 @@
   <img src="https://github-readme-stats.vercel.app/api?username=nehal-ansari&show_icons=true&theme=tokyonight" alt="Nehal's GitHub stats" height="180"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehal-ansari&layout=compact&theme=tokyonight" alt="Top Languages" height="180"/>
 </p>  
+
+![Profile Views](https://komarev.com/ghpvc/?username=nehal-ansari&color=blue)
 
 ---
 
